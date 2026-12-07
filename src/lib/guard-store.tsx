@@ -59,6 +59,9 @@ export function GuardProvider({ children }: { children: ReactNode }) {
     const d = localStorage.getItem("aig-dark") === "1";
     setDark(d);
     document.documentElement.classList.toggle("dark", d);
+    const now = Date.now();
+    setLogs(seedLogs(now));
+    setAgents((as) => as.map((a, i) => ({ ...a, lastActivity: now - (i + 1) * 70_000 })));
     setHydrated(true);
   }, []);
 

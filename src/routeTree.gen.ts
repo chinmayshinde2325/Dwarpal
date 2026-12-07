@@ -11,7 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ActivityRouteImport } from './routes/activity'
+import { Route as AttackTestRouteImport } from './routes/attack-test'
 import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as KillSwitchRouteImport } from './routes/kill-switch'
+import { Route as MaskingLabRouteImport } from './routes/masking-lab'
 import { Route as LoginRoleRouteImport } from './routes/login.$role'
 
 const IndexRoute = IndexRouteImport.update({
@@ -24,9 +27,24 @@ const ActivityRoute = ActivityRouteImport.update({
   path: '/activity',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AttackTestRoute = AttackTestRouteImport.update({
+  id: '/attack-test',
+  path: '/attack-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DashboardRoute = DashboardRouteImport.update({
   id: '/dashboard',
   path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KillSwitchRoute = KillSwitchRouteImport.update({
+  id: '/kill-switch',
+  path: '/kill-switch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MaskingLabRoute = MaskingLabRouteImport.update({
+  id: '/masking-lab',
+  path: '/masking-lab',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LoginRoleRoute = LoginRoleRouteImport.update({
@@ -38,34 +56,68 @@ const LoginRoleRoute = LoginRoleRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/activity': typeof ActivityRoute
+  '/attack-test': typeof AttackTestRoute
   '/dashboard': typeof DashboardRoute
+  '/kill-switch': typeof KillSwitchRoute
+  '/masking-lab': typeof MaskingLabRoute
   '/login/$role': typeof LoginRoleRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/activity': typeof ActivityRoute
+  '/attack-test': typeof AttackTestRoute
   '/dashboard': typeof DashboardRoute
+  '/kill-switch': typeof KillSwitchRoute
+  '/masking-lab': typeof MaskingLabRoute
   '/login/$role': typeof LoginRoleRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/activity': typeof ActivityRoute
+  '/attack-test': typeof AttackTestRoute
   '/dashboard': typeof DashboardRoute
+  '/kill-switch': typeof KillSwitchRoute
+  '/masking-lab': typeof MaskingLabRoute
   '/login/$role': typeof LoginRoleRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/activity' | '/dashboard' | '/login/$role'
+  fullPaths:
+    | '/'
+    | '/activity'
+    | '/attack-test'
+    | '/dashboard'
+    | '/kill-switch'
+    | '/masking-lab'
+    | '/login/$role'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/activity' | '/dashboard' | '/login/$role'
-  id: '__root__' | '/' | '/activity' | '/dashboard' | '/login/$role'
+  to:
+    | '/'
+    | '/activity'
+    | '/attack-test'
+    | '/dashboard'
+    | '/kill-switch'
+    | '/masking-lab'
+    | '/login/$role'
+  id:
+    | '__root__'
+    | '/'
+    | '/activity'
+    | '/attack-test'
+    | '/dashboard'
+    | '/kill-switch'
+    | '/masking-lab'
+    | '/login/$role'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ActivityRoute: typeof ActivityRoute
+  AttackTestRoute: typeof AttackTestRoute
   DashboardRoute: typeof DashboardRoute
+  KillSwitchRoute: typeof KillSwitchRoute
+  MaskingLabRoute: typeof MaskingLabRoute
   LoginRoleRoute: typeof LoginRoleRoute
 }
 
@@ -85,11 +137,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ActivityRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/attack-test': {
+      id: '/attack-test'
+      path: '/attack-test'
+      fullPath: '/attack-test'
+      preLoaderRoute: typeof AttackTestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/dashboard': {
       id: '/dashboard'
       path: '/dashboard'
       fullPath: '/dashboard'
       preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kill-switch': {
+      id: '/kill-switch'
+      path: '/kill-switch'
+      fullPath: '/kill-switch'
+      preLoaderRoute: typeof KillSwitchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/masking-lab': {
+      id: '/masking-lab'
+      path: '/masking-lab'
+      fullPath: '/masking-lab'
+      preLoaderRoute: typeof MaskingLabRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/login/$role': {
@@ -105,7 +178,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ActivityRoute: ActivityRoute,
+  AttackTestRoute: AttackTestRoute,
   DashboardRoute: DashboardRoute,
+  KillSwitchRoute: KillSwitchRoute,
+  MaskingLabRoute: MaskingLabRoute,
   LoginRoleRoute: LoginRoleRoute,
 }
 export const routeTree = rootRouteImport

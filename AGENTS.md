@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## AI Guard architecture
+- All app state (role session, agents, logs, judge progress) lives in `src/lib/guard-store.tsx` (React context, demo only, no backend); pure rules live in `src/lib/guard-logic.ts` with tests in `src/test/guard-logic.test.ts`.
+- Signed-in pages wrap their content in `<AppShell>`; it redirects to `/` when no role is signed in.
+- Role accent comes from `data-role` setting `--role`; use `primary`/`role` tokens, never per-role hard-coded colors.
+- Clickable actions use `SafeButton` (or `useOnce`) so a double click runs once.
+- Log decisions append a new chained entry instead of editing old ones, so integrity verification stays valid.

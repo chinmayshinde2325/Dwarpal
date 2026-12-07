@@ -80,12 +80,12 @@ function Dashboard() {
                 <span className="text-muted-foreground">{timeAgo(a.lastActivity)}</span>
               </div>
               {(can(role, "pauseAgent") || can(role, "stopAgent")) && !killed && (
-                <div className="mt-4 flex gap-2">
+                <div className="mt-4 grid grid-cols-2 gap-1.5 [&>button]:px-2">
                   {can(role, "pauseAgent") && (a.status === "active"
-                    ? <SafeButton size="sm" variant="outline" className="flex-1" onClick={() => setAgentStatus(a.name, "paused")}><Pause className="size-3.5" />Pause</SafeButton>
-                    : <SafeButton size="sm" variant="outline" className="flex-1" onClick={() => setAgentStatus(a.name, "active")}><Play className="size-3.5" />Resume</SafeButton>)}
+                    ? <SafeButton size="sm" variant="outline" className="w-full" onClick={() => setAgentStatus(a.name, "paused")}><Pause className="size-3.5" />Pause</SafeButton>
+                    : <SafeButton size="sm" variant="outline" className="w-full" onClick={() => setAgentStatus(a.name, "active")}><Play className="size-3.5" />Resume</SafeButton>)}
                   {can(role, "stopAgent") && a.status !== "stopped" && (
-                    <SafeButton size="sm" variant="destructive" className="flex-1" onClick={() => setAgentStatus(a.name, "stopped")}><Square className="size-3.5" />Stop</SafeButton>)}
+                    <SafeButton size="sm" variant="destructive" className="w-full" onClick={() => setAgentStatus(a.name, "stopped")}><Square className="size-3.5" />Stop</SafeButton>)}
                 </div>
               )}
             </div>
