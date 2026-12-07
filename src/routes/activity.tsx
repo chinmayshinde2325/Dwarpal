@@ -43,7 +43,7 @@ function ActivityLog() {
 
   return (
     <>
-      <PageTitle icon={Activity} title="Activity Log" sub="Every action your AI agents tried, and what Dwarpal decided.">
+      <PageTitle icon={Activity} title="Activity Log" sub="Every action your AI agents tried, and what द्वारpal decided.">
         <div className="flex flex-wrap items-center gap-2">
           <span className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ring-1 ring-inset",
             integrity === "verified" ? "bg-success/12 text-success ring-success/25" : integrity === "broken" ? "bg-destructive/12 text-destructive ring-destructive/25" : "bg-muted text-muted-foreground ring-border")}>

@@ -26,7 +26,7 @@ function MaskingLab() {
 
   return (
     <>
-      <PageTitle icon={ScanEye} title="Masking Lab" sub="Type or paste your own text. Dwarpal hides personal details before an agent can share them." />
+      <PageTitle icon={ScanEye} title="Masking Lab" sub="Type or paste your own text. द्वारpal hides personal details before an agent can share them." />
       <div className="grid gap-5 lg:grid-cols-2">
         <div className="rounded-2xl border bg-card p-5 shadow-soft">
           <label htmlFor="mask-in" className="text-sm font-semibold">Your text</label>

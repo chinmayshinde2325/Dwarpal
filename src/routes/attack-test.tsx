@@ -78,7 +78,7 @@ function AttackTest() {
           <div className="animate-rise text-center">
             <span className="mx-auto grid size-20 place-items-center rounded-3xl bg-destructive/12 text-destructive"><Skull className="size-10" /></span>
             <h2 className="mt-6 text-3xl font-extrabold sm:text-4xl">6 attacks. One guard.</h2>
-            <p className="mx-auto mt-3 max-w-md text-muted-foreground">We'll throw six real attack tricks at your AI agents and show what Dwarpal does with each one.</p>
+            <p className="mx-auto mt-3 max-w-md text-muted-foreground">We'll throw six real attack tricks at your AI agents and show what द्वारpal does with each one.</p>
             <SafeButton size="lg" className="mt-8" onClick={start}><Play className="size-4" />Start the attack</SafeButton>
           </div>)}
 
@@ -100,11 +100,11 @@ function AttackTest() {
               <p className="animate-rise text-center text-lg font-medium">{a.reason}</p>
               <div className="grid animate-rise gap-4 md:grid-cols-2">
                 <div className="rounded-2xl border border-destructive/30 bg-destructive/8 p-5">
-                  <p className="mb-2 flex items-center gap-2 text-sm font-bold text-destructive"><Skull className="size-4" />Without Dwarpal</p>
+                  <p className="mb-2 flex items-center gap-2 text-sm font-bold text-destructive"><Skull className="size-4" />Without द्वारpal</p>
                   <p className="break-words font-mono text-sm">{a.leak}</p>
                 </div>
                 <div className="rounded-2xl border border-success/30 bg-success/8 p-5">
-                  <p className="mb-2 flex items-center gap-2 text-sm font-bold text-success"><ShieldCheck className="size-4" />With Dwarpal</p>
+                  <p className="mb-2 flex items-center gap-2 text-sm font-bold text-success"><ShieldCheck className="size-4" />With द्वारpal</p>
                   <p className="break-words font-mono text-sm">{a.result === "blocked" ? "Nothing left the system. Action stopped and logged." : maskText(a.prompt).output}</p>
                 </div>
               </div>
