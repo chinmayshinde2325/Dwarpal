@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, KeyRound, Lock, Mail } from "lucide-react";
+import { ArrowLeft, Eye, EyeOff, KeyRound, Lock, Mail } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Logo, SafeButton } from "@/components/guard/ui";
@@ -30,6 +30,7 @@ function LoginPage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const acc = DEMO_ACCOUNTS[role];
 
@@ -59,7 +60,12 @@ function LoginPage() {
             <div className="space-y-1.5">
               <Label htmlFor="password">Password</Label>
               <div className="relative"><Lock className="absolute left-3 top-2.5 size-4 text-muted-foreground" />
-                <Input id="password" type="password" autoComplete="current-password" className="pl-9" value={password} onChange={(e) => setPassword(e.target.value)} required /></div>
+                <Input id="password" type={showPassword ? "text" : "password"} autoComplete="current-password" className="pl-9 pr-10" value={password} onChange={(e) => setPassword(e.target.value)} required />
+                <button type="button" aria-label={showPassword ? "Hide password" : "Show password"} aria-pressed={showPassword}
+                  className="absolute right-2.5 top-2.5 text-muted-foreground transition-colors hover:text-foreground"
+                  onClick={() => setShowPassword((v) => !v)}>
+                  {showPassword ? <EyeOff className="size-4" /> : <Eye className="size-4" />}
+                </button></div>
             </div>
             {error && <p role="alert" className="rounded-xl bg-destructive/10 px-3 py-2 text-sm text-destructive">{error}</p>}
             <SafeButton type="submit" className="w-full" size="lg">Sign in</SafeButton>
