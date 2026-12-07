@@ -20,8 +20,8 @@ export const Route = createFileRoute("/activity")({
     ...(typeof s["q"] === "string" ? { q: s["q"] } : {}),
   }),
   head: () => ({ meta: [
-    { title: "Activity Log — AI Guard" }, { name: "description", content: "Every AI agent action, with tamper-proof logging." },
-    { property: "og:title", content: "Activity Log — AI Guard" }, { property: "og:description", content: "Every AI agent action, with tamper-proof logging." },
+    { title: "Activity Log — Dwarpal" }, { name: "description", content: "Every AI agent action, with tamper-proof logging." },
+    { property: "og:title", content: "Activity Log — Dwarpal" }, { property: "og:description", content: "Every AI agent action, with tamper-proof logging." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: () => <AppShell><ActivityLog /></AppShell>,
@@ -43,7 +43,7 @@ function ActivityLog() {
 
   return (
     <>
-      <PageTitle icon={Activity} title="Activity Log" sub="Every action your AI agents tried, and what AI Guard decided.">
+      <PageTitle icon={Activity} title="Activity Log" sub="Every action your AI agents tried, and what Dwarpal decided.">
         <div className="flex flex-wrap items-center gap-2">
           <span className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold ring-1 ring-inset",
             integrity === "verified" ? "bg-success/12 text-success ring-success/25" : integrity === "broken" ? "bg-destructive/12 text-destructive ring-destructive/25" : "bg-muted text-muted-foreground ring-border")}>

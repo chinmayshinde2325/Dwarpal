@@ -83,10 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AI Guard — AI Agent Access Control" },
+      { title: "Dwarpal — AI Agent Access Control" },
       { name: "description", content: "Let AI work. Stay in control. Live security controls for your AI agents." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "AI Guard — AI Agent Access Control" },
+      { property: "og:title", content: "Dwarpal — AI Agent Access Control" },
       { property: "og:description", content: "Let AI work. Stay in control. Live security controls for your AI agents." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/dashboard")({
   head: () => ({ meta: [
-    { title: "Dashboard — AI Guard" }, { name: "description", content: "Live security health of your AI agents." },
-    { property: "og:title", content: "Dashboard — AI Guard" }, { property: "og:description", content: "Live security health of your AI agents." },
+    { title: "Dashboard — Dwarpal" }, { name: "description", content: "Live security health of your AI agents." },
+    { property: "og:title", content: "Dashboard — Dwarpal" }, { property: "og:description", content: "Live security health of your AI agents." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: () => <AppShell><Dashboard /></AppShell>,

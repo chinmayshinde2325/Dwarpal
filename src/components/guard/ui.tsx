@@ -17,7 +17,7 @@ export function Logo({ className }: { className?: string }) {
       <span className="grid size-9 place-items-center rounded-xl bg-primary text-primary-foreground shadow-soft">
         <ShieldCheck className="size-5" />
       </span>
-      <span className="font-display text-lg font-bold tracking-tight">AI Guard</span>
+      <span className="font-display text-lg font-bold tracking-tight">Dwarpal</span>
     </div>
   );
 }

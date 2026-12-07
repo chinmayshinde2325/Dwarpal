@@ -9,8 +9,8 @@ import { useGuard } from "@/lib/guard-store";
 
 export const Route = createFileRoute("/masking-lab")({
   head: () => ({ meta: [
-    { title: "Masking Lab — AI Guard" }, { name: "description", content: "Paste any text and see personal data hidden before an AI agent can share it." },
-    { property: "og:title", content: "Masking Lab — AI Guard" }, { property: "og:description", content: "See personal data hidden in real time." },
+    { title: "Masking Lab — Dwarpal" }, { name: "description", content: "Paste any text and see personal data hidden before an AI agent can share it." },
+    { property: "og:title", content: "Masking Lab — Dwarpal" }, { property: "og:description", content: "See personal data hidden in real time." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: () => <AppShell><MaskingLab /></AppShell>,
@@ -26,7 +26,7 @@ function MaskingLab() {
 
   return (
     <>
-      <PageTitle icon={ScanEye} title="Masking Lab" sub="Type or paste your own text. AI Guard hides personal details before an agent can share them." />
+      <PageTitle icon={ScanEye} title="Masking Lab" sub="Type or paste your own text. Dwarpal hides personal details before an agent can share them." />
       <div className="grid gap-5 lg:grid-cols-2">
         <div className="rounded-2xl border bg-card p-5 shadow-soft">
           <label htmlFor="mask-in" className="text-sm font-semibold">Your text</label>

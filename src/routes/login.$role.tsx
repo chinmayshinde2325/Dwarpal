@@ -14,10 +14,10 @@ export const Route = createFileRoute("/login/$role")({
     return { role: params.role as Role };
   },
   head: ({ loaderData }) => {
-    const t = loaderData ? `${ROLE_LABEL[loaderData.role]} login — AI Guard` : "Login — AI Guard";
+    const t = loaderData ? `${ROLE_LABEL[loaderData.role]} login — Dwarpal` : "Login — Dwarpal";
     return { meta: [
-      { title: t }, { name: "description", content: "Sign in to AI Guard." },
-      { property: "og:title", content: t }, { property: "og:description", content: "Sign in to AI Guard." },
+      { title: t }, { name: "description", content: "Sign in to Dwarpal." },
+      { property: "og:title", content: t }, { property: "og:description", content: "Sign in to Dwarpal." },
       { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
     ] };
   },

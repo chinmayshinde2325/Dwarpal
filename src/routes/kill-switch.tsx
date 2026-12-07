@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/kill-switch")({
   head: () => ({ meta: [
-    { title: "Kill Switch — AI Guard" }, { name: "description", content: "Stop every AI agent at once." },
-    { property: "og:title", content: "Kill Switch — AI Guard" }, { property: "og:description", content: "Stop every AI agent at once." },
+    { title: "Kill Switch — Dwarpal" }, { name: "description", content: "Stop every AI agent at once." },
+    { property: "og:title", content: "Kill Switch — Dwarpal" }, { property: "og:description", content: "Stop every AI agent at once." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: () => <AppShell><KillSwitch /></AppShell>,

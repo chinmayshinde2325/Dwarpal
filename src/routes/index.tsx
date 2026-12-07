@@ -5,9 +5,9 @@ import { Logo } from "@/components/guard/ui";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AI Guard — Choose your portal" },
-      { name: "description", content: "Sign in to the Admin, Manager or Auditor portal of AI Guard." },
-      { property: "og:title", content: "AI Guard — Choose your portal" },
+      { title: "Dwarpal — Choose your portal" },
+      { name: "description", content: "Sign in to the Admin, Manager or Auditor portal of Dwarpal." },
+      { property: "og:title", content: "Dwarpal — Choose your portal" },
       { property: "og:description", content: "Let AI work. Stay in control." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
